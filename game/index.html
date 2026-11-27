@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wattle's Great Escape — a turkey escape game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <h1>🦃 <span class="wattle">WATTLE'S</span> GREAT ESCAPE</h1>
+  <p id="sub">A turkey, a farmer, an oven and a carving knife — run, Wattle, run!</p>
+  <div id="stage">
+    <canvas id="game" width="960" height="540"></canvas>
+  </div>
+  <p id="help">
+    <span class="key">←</span><span class="key">→</span> or <span class="key">A</span><span class="key">D</span> nudge &nbsp;·&nbsp;
+    <span class="key">SPACE</span> jump (or click) &nbsp;·&nbsp;
+    <span class="key">SHIFT</span> dash &nbsp;·&nbsp;
+    <span class="key">H</span> hide in a haystack &nbsp;·&nbsp;
+    <span class="key">ENTER</span> start / restart<br>
+    Jump fences and crates, dodge the oven and falling carving knives,
+    eat corn for points, grab feathers to heal — and reach the forest gate 1800&nbsp;m away before Farmer Bram grabs you.
+  </p>
+  <button id="muteBtn" type="button">🔊 Sound: ON (M)</button>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

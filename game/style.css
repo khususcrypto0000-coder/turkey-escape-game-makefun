@@ -1,0 +1,55 @@
+/* Wattle's Great Escape — page chrome around the canvas. Autumn palette. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #2b1a12;
+  background-image: radial-gradient(circle at 20% 10%, #5a2f1a 0, transparent 55%),
+    radial-gradient(circle at 85% 90%, #7a3f16 0, transparent 50%);
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  color: #fff3e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+#wrap { width: min(1000px, 98vw); text-align: center; padding: 10px; }
+h1 {
+  font-size: clamp(20px, 3.4vw, 34px);
+  letter-spacing: 1px;
+  color: #ffc94d;
+  text-shadow: 0 3px 0 #7a2d12, 0 6px 14px rgba(0,0,0,.6);
+  margin-bottom: 4px;
+}
+h1 .wattle { color: #ff5a4e; }
+#sub { color: #ffd9a0; font-size: 14px; margin-bottom: 8px; }
+#stage {
+  position: relative;
+  width: 960px;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 4px solid #8a4b1f;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0,0,0,.65);
+  background: #f7c873;
+}
+canvas { display: block; width: 100%; height: auto; cursor: pointer; }
+#help {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #ffe9c4;
+}
+#help b { color: #ffc94d; }
+#help .key {
+  display: inline-block; background: #fff3e0; color: #5a2f1a;
+  border-radius: 5px; padding: 0 7px; font-weight: bold;
+  border-bottom: 2px solid #c98a4b; margin: 0 1px;
+}
+#muteBtn {
+  margin-top: 8px; background: #8a4b1f; color: #fff3e0;
+  border: 2px solid #ffc94d; border-radius: 8px;
+  padding: 6px 14px; font-size: 14px; cursor: pointer;
+  font-family: inherit;
+}
+#muteBtn:hover { background: #a85f28; }
